@@ -1,0 +1,33 @@
+## Interface: 16001
+## Title: QuestPurge
+## Notes: Audita tus bolsas y banco para identificar qué objetos de misión pertenecen a misiones activas y cuáles puedes limpiar.
+## Notes-enUS: Audits your bags and bank to identify which quest items belong to active quests and which are safe to clean up.
+## Author: Petazo & Antigravity
+## Version: 1.1.3
+## IconTexture: Interface\Icons\INV_Misc_Bag_10_Green
+## SavedVariables: QuestPurgeDB
+## SavedVariablesPerCharacter: QuestPurgeCharDB
+## OptionalDeps: Bagnon, QuestieDB, Questie
+
+# Librerías embebidas
+Embeds.xml
+
+# Localización
+Locales\enUS.lua
+Locales\esES.lua
+
+# Datos estáticos y listas blancas
+Data\ProtectedItems.lua
+Data\StaticQuestItems.lua
+
+# Núcleo lógico (Core)
+Core\Init.lua
+Core\QuestScanner.lua
+Core\BagScanner.lua
+Core\Classifier.lua
+
+# Interfaz de usuario (UI)
+UI\TooltipHook.lua
+UI\BagOverlay.lua
+UI\InspectorFrame.lua
+UI\MinimapButton.lua
