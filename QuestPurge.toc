@@ -4,6 +4,7 @@
 ## Notes-enUS: Audits your bags and bank to identify which quest items belong to active quests and which are safe to clean up.
 ## Author: Petazo & Antigravity
 ## Version: 1.1.3
+## X-Curse-Project-ID: 1871276
 ## IconTexture: Interface\Icons\INV_Misc_Bag_10_Green
 ## SavedVariables: QuestPurgeDB
 ## SavedVariablesPerCharacter: QuestPurgeCharDB

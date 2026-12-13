@@ -1,0 +1,19 @@
+# Configuración de empaquetado para CurseForge
+package-as: QuestPurge
+
+ignore:
+  - Libs/**/tests
+  - Libs/**/*.bat
+  - Libs/**/*.sh
+  - Libs/**/check_globals.sh
+  - .git
+  - .github
+  - .gitignore
+  - .pkgmeta
+  - GEMINI.md
+  - ROADMAP.md
+  - task.md
+  - agent_activity.log
+  - *.bak
+  - *.old
+  - *.log
